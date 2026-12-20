@@ -15,6 +15,7 @@ While ChatGPT is a valuable tool for writing, it is essential to adhere to commu
 * [chatpdf](https://www.chatpdf.com/) - chat with any PDF
 * [Hammer Scholar](http://hammerscholar.net/) - a brand new Smart Scientific PDF Reader
 * [ChatPaper](https://github.com/kaixindelele/ChatPaper) - A tool for paper revise, read, and improvement
+* [ReMynd](https://remyndai.com) - macOS desktop app that gives your computer local photographic memory for you and your AI agents. Captures focused windows and runs local audio transcription on your Mac, stored on your computer by default.
 
 
 ## Prompts for writing
